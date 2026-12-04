@@ -1,4 +1,4 @@
-# Louisiana Museum Walkthrough
+# Louisiana museum interactive game
 
 A third-person 3D walkthrough of the Louisiana Museum of Modern Art grounds and interior, built in Godot 4.7. Everything you see is generated from code and baked data. Explore the museum, talk to visitors, take photographs, and follow a short story that ends in a sunset finale, followed by free roam.
 
