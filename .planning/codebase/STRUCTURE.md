@@ -1,3 +1,7 @@
+---
+last_mapped_commit: 81857ce8bf88fdae2aabe14d8e43542e9a525a24
+last_mapped_at: 2026-12-04
+---
 # Codebase Structure
 
 **Analysis Date:** 2026-12-04
