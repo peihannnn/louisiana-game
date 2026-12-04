@@ -1,0 +1,4 @@
+backup_*/
+.godot/
+.DS_Store
+.planning/
