@@ -2,10 +2,16 @@
 
 A third-person 3D walkthrough of the Louisiana Museum of Modern Art grounds and interior, built in Godot 4.7. Everything you see is generated from code and baked data. Explore the museum, talk to visitors, take photographs, and follow a short story that ends in a sunset finale, followed by free roam.
 
-## Running
+**▶ [Play in your browser](https://peihannnn.github.io/louisiana-game/)** (desktop Chrome, Edge or Firefox recommended; about 45 MB to load)
+
+![Demo: walking from the grounds into the museum entrance](docs/demo.gif)
+
+## Running locally
 
 1. Install [Godot 4.7](https://godotengine.org/) (Forward+ renderer).
 2. Open `project.godot` in the editor and press Run.
+
+The web version uses Godot's Compatibility renderer, so it skips screen-space reflections and looks slightly flatter than the desktop build. To rebuild it, export the "Web" preset to `build/web/` and push that folder to the `gh-pages` branch.
 
 ## Controls
 
